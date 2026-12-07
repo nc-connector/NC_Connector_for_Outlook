@@ -549,7 +549,7 @@ internal static class SelectionTests {
     static void TestPolicyBanner(IList directory,string previewPath) {
         var helper=Type("Utilities.PolicyUiHelper");
         var strings=Type("Utilities.Strings");
-        foreach(string locale in new[]{"de","en","fr","cs","es","hu","it","ja","nl","pl","pt_BR","pt_PT","ru","zh_CN","zh_TW"}) {
+        foreach(string locale in new[]{"de","en","fr","cs","es","hu","it","ja","nl","pl","pt_BR","pt_PT","ru","tr","zh_CN","zh_TW"}) {
             strings.GetMethod("SetPreferredUiLanguage",All).Invoke(null,new object[]{locale});
             foreach(string access in new[]{"ACTIVE","GRACE"}) foreach(bool connectionError in new[]{false,true}) foreach(bool admin in new[]{false,true}) {
                 object status=PolicyStatus(access,true,true,"active",admin,connectionError);

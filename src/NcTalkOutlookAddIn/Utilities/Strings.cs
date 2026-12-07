@@ -18,7 +18,7 @@ namespace NcTalkOutlookAddIn.Utilities
     // - Resources/_locales/<language>/messages.json
     //
     // Supported language codes:
-    // - de (default), en, fr, cs, es, hu, it, ja, nl, pl, pt_BR, pt_PT, ru, zh_CN, zh_TW
+    // - de (default), en, fr, cs, es, hu, it, ja, nl, pl, pt_BR, pt_PT, ru, tr, zh_CN, zh_TW
     internal static class Strings
     {
         private const string DefaultLanguageCode = "de";
@@ -40,6 +40,7 @@ namespace NcTalkOutlookAddIn.Utilities
             "pt_BR",
             "pt_PT",
             "ru",
+            "tr",
             "zh_CN",
             "zh_TW"
         };

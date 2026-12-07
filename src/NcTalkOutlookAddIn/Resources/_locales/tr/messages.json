@@ -1,0 +1,1475 @@
+{
+  "sharing_already_inserted": {
+    "message": "Bu ileti zaten bir Nextcloud paylaşımı içeriyor. Ek kuralları eklenen diğer dosyalar için de geçerlidir. Paylaşım gerekiyorsa bu ekleri kaldırın ve yeni bir iletide paylaşın."
+  },
+  "sharing_finish_before_send": {
+    "message": "Bu iletiyi göndermeden önce açık olan Nextcloud paylaşım sihirbazını tamamlayın ya da iptal edin."
+  },
+  "outlook_resource_group_by_label": {
+    "message": "Gruplandırma"
+  },
+  "outlook_resource_grouping_none": {
+    "message": "Yok"
+  },
+  "outlook_resource_filter_any": {
+    "message": "Tümü"
+  },
+  "outlook_resource_minimum_capacity": {
+    "message": "En az kapasite"
+  },
+  "outlook_resource_expand_all": {
+    "message": "Tümünü genişlet"
+  },
+  "outlook_resource_collapse_all": {
+    "message": "Tümünü daralt"
+  },
+  "outlook_resource_expand_group": {
+    "message": "Grubu genişlet"
+  },
+  "outlook_resource_collapse_group": {
+    "message": "Grubu daralt"
+  },
+  "outlook_resource_features_filter": {
+    "message": "Özellikler (tümü gerekli)"
+  },
+  "outlook_resource_features_selected": {
+    "message": "{0} seçili"
+  },
+  "outlook_resource_clear_filters": {
+    "message": "Filtreleri sıfırla"
+  },
+  "outlook_resource_without_information": {
+    "message": "Belirtilmemiş"
+  },
+  "outlook_resource_only_available": {
+    "message": "Yalnızca uygun olanlar"
+  },
+  "outlook_resource_availability_label": {
+    "message": "Uygunluk"
+  },
+  "outlook_resource_available": {
+    "message": "Uygun"
+  },
+  "outlook_resource_busy": {
+    "message": "Meşgul"
+  },
+  "outlook_resource_unknown": {
+    "message": "Bilinmiyor"
+  },
+  "outlook_resource_checking": {
+    "message": "Denetleniyor…"
+  },
+  "outlook_resource_show_availability": {
+    "message": "Uygunluğu göster"
+  },
+  "outlook_resource_appointment_interval_label": {
+    "message": "Randevu"
+  },
+  "outlook_resource_availability_title": {
+    "message": "Kaynak uygunluğu"
+  },
+  "outlook_resource_date_label": {
+    "message": "Tarih"
+  },
+  "outlook_resource_previous_day": {
+    "message": "Önceki gün"
+  },
+  "outlook_resource_next_day": {
+    "message": "Sonraki gün"
+  },
+  "outlook_resource_time_zone_label": {
+    "message": "Saat dilimi"
+  },
+  "outlook_resource_today": {
+    "message": "Bugün"
+  },
+  "outlook_resource_availability_failed": {
+    "message": "Uygunluk bilgisi alınamadı."
+  },
+  "outlook_resource_grouping_save_failed": {
+    "message": "Gruplandırma tercihi kaydedilemedi."
+  },
+  "outlook_resource_close_button": {
+    "message": "Kapat"
+  },
+  "outlook_resource_appointment_changed": {
+    "message": "Randevu saati değişti. Uygunluğu denetlemek için kaynak seçiciyi yeniden açın."
+  },
+  "outlook_resource_ribbon_label": {
+    "message": "Nextcloud kaynağı ekle"
+  },
+  "outlook_resource_ribbon_tooltip": {
+    "message": "Bu randevu için bir Nextcloud odası ve kaynaklar seçin."
+  },
+  "outlook_resource_dialog_title": {
+    "message": "Nextcloud odaları ve kaynakları"
+  },
+  "outlook_resource_search_label": {
+    "message": "Ara"
+  },
+  "outlook_resource_rooms_label": {
+    "message": "Odalar"
+  },
+  "outlook_resource_resources_label": {
+    "message": "Kaynaklar"
+  },
+  "outlook_resource_name_label": {
+    "message": "Ad"
+  },
+  "outlook_resource_kind_label": {
+    "message": "Tür"
+  },
+  "outlook_resource_calendar_address_label": {
+    "message": "Takvim adresi"
+  },
+  "outlook_resource_room_type_label": {
+    "message": "Oda türü"
+  },
+  "outlook_resource_type_label": {
+    "message": "Kaynak türü"
+  },
+  "outlook_resource_capacity_label": {
+    "message": "Kişi sayısı"
+  },
+  "outlook_resource_building_label": {
+    "message": "Bina"
+  },
+  "outlook_resource_address_label": {
+    "message": "Adres"
+  },
+  "outlook_resource_floor_label": {
+    "message": "Kat"
+  },
+  "outlook_resource_room_number_label": {
+    "message": "Oda numarası"
+  },
+  "outlook_resource_features_label": {
+    "message": "Donanım"
+  },
+  "outlook_resource_room_kind": {
+    "message": "Oda"
+  },
+  "outlook_resource_other_kind": {
+    "message": "Kaynak"
+  },
+  "outlook_resource_not_provided": {
+    "message": "Belirtilmemiş"
+  },
+  "outlook_resource_selection_hint": {
+    "message": "En fazla bir oda ve istediğiniz sayıda kaynak seçin."
+  },
+  "outlook_resource_ifb_disabled_hint": {
+    "message": "Internet Boş/Meşgul (IFB) devre dışı. Zamanlama Yardımcısı'nda uygunluğu görmek için Ayarlar'dan etkinleştirin."
+  },
+  "outlook_resource_no_results": {
+    "message": "Eşleşen oda veya kaynak yok."
+  },
+  "outlook_resource_apply_button": {
+    "message": "Uygula"
+  },
+  "outlook_resource_load_failed": {
+    "message": "Nextcloud odaları ve kaynakları yüklenemedi. Lütfen bağlantıyı denetleyip yeniden deneyin."
+  },
+  "outlook_resource_apply_failed": {
+    "message": "Seçim tam olarak uygulanamadı. Kaydetmeden önce randevunun kaynaklarını ve konumunu denetleyin."
+  },
+  "outlook_resource_editable_appointment_required": {
+    "message": "Nextcloud kaynakları eklemek için düzenleyicisi siz olduğunuz, düzenlenebilir bir randevu açın."
+  },
+  "outlook_resource_booking_hint": {
+    "message": "Rezervasyon için bu Nextcloud takvimine yönelik yapılandırılmış CalDAV Synchronizer gerekir. NC Connector seçimi randevuya ekler ancak rezervasyon yapmaz."
+  },
+  "options_remove_credentials_failed": {
+    "message": "Kayıtlı oturum bilgileri kaldırılamadı. Lütfen yeniden deneyin."
+  },
+  "connection_rate_limited": {
+    "message": "Nextcloud istekleri geçici olarak sınırlıyor. Lütfen bir süre bekleyip daha sonra yeniden deneyin."
+  },
+  "connection_reauthenticate": {
+    "message": "Yeniden oturum aç"
+  },
+  "options_remove_credentials_button": {
+    "message": "Kayıtlı oturum bilgilerini kaldır"
+  },
+  "options_remove_credentials_confirm": {
+    "message": "Kayıtlı oturum bilgileri bu Outlook profilinden kaldırılsın mı? Lütfen önce devam eden yüklemeleri ve diğer NC Connector işlemlerini tamamlayın."
+  },
+  "options_remove_credentials_hint": {
+    "message": "Kayıtlı kullanıcı adını ve uygulama parolasını bu Outlook profilinden kaldırır. Nextcloud adresi ve diğer ayarlar korunur. Nextcloud'daki uygulama parolası silinmez."
+  },
+  "connection_auth_required": {
+    "message": "Nextcloud oturumunuz artık geçerli değil. Lütfen yeniden oturum açın."
+  },
+  "options_remove_credentials_success": {
+    "message": "Kayıtlı oturum bilgileri kaldırıldı. Lütfen Genel bölümünden yeniden oturum açın."
+  },
+  "options_remove_credentials_busy": {
+    "message": "Lütfen önce devam eden yüklemeleri tamamlayın, ardından yeniden deneyin."
+  },
+  "send_policy_check_failed": {
+    "message": "Bu ileti için merkezi gönderim gereksinimleri karşılanamadı. İleti gönderilmedi. Bağlantıyı denetleyin ya da yöneticinize başvurun."
+  },
+  "send_policy_failure_mode_invalid": {
+    "message": "Merkezi olarak yapılandırılan ‘SendPolicyFailureMode’ ayarı geçersiz. ‘failopen’ uygulanıyor. Lütfen yöneticinize başvurun."
+  },
+  "send_policy_nextcloud_unavailable": {
+    "message": "Nextcloud şu anda erişilemez durumda."
+  },
+  "send_policy_backend_unavailable": {
+    "message": "NC Connector Backend şu anda kullanılamıyor."
+  },
+  "send_policy_signature_warning": {
+    "message": "Bu ileti için öngörülen merkezi imza yüklenemedi. İleti yine de gönderilebilir."
+  },
+  "send_policy_attachment_warning": {
+    "message": "Ekler gerektiği şekilde NC Connector üzerinden paylaşılamadı. Normal ek olarak kalıyorlar. İleti yine de gönderilebilir."
+  },
+  "send_policy_combined_warning": {
+    "message": "Merkezi imza ve zorunlu ek paylaşımı tamamlanamadı. İleti yine de gönderilebilir, paylaşılamayan dosyalar normal ek olarak kalır."
+  },
+  "send_policy_unavailable_blocked": {
+    "message": "Kuruluşunuz merkezi gönderim politikalarının zorunlu uygulanmasını gerektiriyor. İleti gönderilmedi. Bağlantı yeniden sağlandıktan sonra tekrar deneyin."
+  },
+  "managed_auth_mode_invalid": {
+    "message": "Merkezi olarak yapılandırılan oturum açma yöntemi geçersiz. Nextcloud ile giriş seçildi ancak otomatik olarak başlatılmıyor. Lütfen yöneticinize başvurun."
+  },
+  "options_defaults_source_label": {
+    "message": "Varsayılan değerlerin kaynağı"
+  },
+  "options_defaults_source_local": {
+    "message": "Yerel ayarlar"
+  },
+  "options_defaults_source_backend": {
+    "message": "NC Connector Backend"
+  },
+  "options_defaults_source_help": {
+    "message": "Düzenlenebilir varsayılan değerlerin hangi kaynaktan alınacağını seçin. Kilitli politikalar her durumda geçerlidir."
+  },
+  "options_defaults_source_managed_tooltip": {
+    "message": "Varsayılan değerlerin kaynağı yöneticiniz tarafından belirlenir."
+  },
+  "options_defaults_source_tabs_tooltip": {
+    "message": "Bu varsayılan değerler sunucu bileşeninden gelir. Kayıtlı yerel ayarlar korunur."
+  },
+  "options_defaults_source_seat_required_tooltip": {
+    "message": "Varsayılan değerlerin kaynağını seçebilmek için sunucu bileşeni ve size atanmış, geçerli ve etkin bir NC Connector kullanıcı lisansı gerekir."
+  },
+  "managed_defaults_source_invalid": {
+    "message": "Merkezi olarak yapılandırılan varsayılan değer kaynağı geçersiz. Yerel varsayılanlar uygulanıyor. Lütfen yöneticinize başvurun."
+  },
+  "managed_ifb_policy_invalid": {
+    "message": "Merkezi olarak yönetilen bir IFB ayarı geçersiz. IFB devre dışı kalır. Lütfen yöneticinize başvurun."
+  },
+  "managed_update_notify_policy_invalid": {
+    "message": "Merkezi olarak yapılandırılan güncelleme bildirimi ayarı geçersiz. Bildirimler kapalı kalır. Lütfen yöneticinize başvurun."
+  },
+  "options_logging_managed_hint": {
+    "message": "Günlük ayarları kuruluşunuz tarafından yönetiliyor ve burada değiştirilemez."
+  },
+  "managed_logging_policy_invalid": {
+    "message": "Merkezi olarak yapılandırılan bir günlük değeri geçersiz. Geçersiz değerler yerine varsayılanlar kullanılır: hata ayıklama günlüğü kapalı, günlük anonimleştirme açık. Lütfen yöneticinize başvurun."
+  },
+  "extName": {
+    "message": "NC Connector for Outlook"
+  },
+  "ui_button_ok": {
+    "message": "Tamam"
+  },
+  "ui_button_cancel": {
+    "message": "İptal"
+  },
+  "ui_button_clear": {
+    "message": "Temizle"
+  },
+  "ui_insert_button_label": {
+    "message": "Talk bağlantısı ekle"
+  },
+  "ui_create_title_label": {
+    "message": "Başlık"
+  },
+  "ui_create_add_users_label": {
+    "message": "Kullanıcı ekle"
+  },
+  "ui_create_add_guests_label": {
+    "message": "Misafir ekle"
+  },
+  "talk_password_policy_error": {
+    "message": "Parola en az $1 karakter uzunluğunda olmalıdır."
+  },
+  "ui_password_generate_label": {
+    "message": "Oluştur"
+  },
+  "ui_create_lobby_label": {
+    "message": "Başlangıç saatine kadar bekleme salonu"
+  },
+  "ui_create_listable_label": {
+    "message": "Aramada göster"
+  },
+  "talk_option_add_users_title": {
+    "message": "👤 Kullanıcı ekle"
+  },
+  "talk_option_add_users_line1": {
+    "message": "Kurum içi Nextcloud kullanıcıları doğrudan odaya eklenir"
+  },
+  "talk_option_add_users_line2": {
+    "message": "Oda Nextcloud Talk'ta hemen görünür olur"
+  },
+  "talk_option_add_guests_title": {
+    "message": "🌍 Misafir ekle"
+  },
+  "talk_option_add_guests_line1": {
+    "message": "Misafirler de doğrudan odaya eklenir"
+  },
+  "talk_option_add_guests_line2": {
+    "message": "⚠️ Kişisel erişim bağlantısını içeren ayrı (ek) bir e-posta alırlar"
+  },
+  "talk_option_listable_title": {
+    "message": "🔍 Aramada göster"
+  },
+  "talk_option_listable_line1": {
+    "message": "Oda, Talk araması ile bulunabilir"
+  },
+  "talk_option_listable_line2": {
+    "message": "⚠️ Yeniden bulmayı kolaylaştırır ancak tüm kullanıcılar tarafından bulunabilir."
+  },
+  "talk_option_lobby_title": {
+    "message": "🚪 Başlangıç saatine kadar bekleme salonu"
+  },
+  "talk_option_lobby_line1": {
+    "message": "Katılımcılar başlangıçtan önce bekleme salonuna alınır ve henüz görüşmeye katılamaz"
+  },
+  "talk_option_lobby_line2": {
+    "message": "⚠️ Katılım yalnızca ayarlanan başlangıç saatinden itibaren (ya da bir moderatör bekleme salonunu kapattığında) mümkündür"
+  },
+  "talk_option_lobby_line3": {
+    "message": "Kimsenin toplantıya ya da web seminerine erken katılmaması için idealdir."
+  },
+  "ui_create_roomtype_label": {
+    "message": "Oda türü"
+  },
+  "ui_create_mode_event": {
+    "message": "Etkinlik görüşmesi"
+  },
+  "ui_create_mode_standard": {
+    "message": "Grup görüşmesi"
+  },
+  "talk_roomtype_group_title": {
+    "message": "🗨️ Grup görüşmesi"
+  },
+  "talk_roomtype_group_line1": {
+    "message": "Kalıcı: siz silene kadar kalır"
+  },
+  "talk_roomtype_group_line2": {
+    "message": "Günlük kullanım: ekipler, departmanlar, süren projeler ve tekrarlayan randevular için ideal"
+  },
+  "talk_roomtype_group_line3": {
+    "message": "Geçmişli: tüm sohbet istenildiği zaman incelenebilir"
+  },
+  "talk_roomtype_event_title": {
+    "message": "📅 Etkinlik görüşmesi"
+  },
+  "talk_roomtype_event_line1": {
+    "message": "Süreli: belirli bir randevu ya da etkinlik için"
+  },
+  "talk_roomtype_event_line2": {
+    "message": "Hızlı ve hafif: toplantılar, eğitimler ya da web seminerleri için uygun"
+  },
+  "talk_roomtype_event_line3": {
+    "message": "Kendiliğinden temizlenir: bir süre sonra otomatik olarak kaldırılır"
+  },
+  "ui_create_moderator_label": {
+    "message": "Moderatör (isteğe bağlı)"
+  },
+  "ui_create_moderator_hint": {
+    "message": "Belirtilirse oda oluşturulduktan sonra moderatörlük bu kullanıcıya devredilir ve siz odadan ayrılırsınız."
+  },
+  "ui_delegate_status_none_with_email": {
+    "message": "Eşleşme yok."
+  },
+  "ui_create_failed": {
+    "message": "Nextcloud Talk odası oluşturulamadı:\n$1\nLütfen seçenekleri denetleyin."
+  },
+  "ui_moderator_transfer_failed": {
+    "message": "Moderatörlük devredilemedi."
+  },
+  "ui_moderator_transfer_failed_with_reason": {
+    "message": "Moderatörlük devredilemedi:\n$1"
+  },
+  "ui_alert_room_created": {
+    "message": "\"$1\" Talk odası oluşturuldu."
+  },
+  "ui_default_title": {
+    "message": "Toplantı"
+  },
+  "ui_description_heading": {
+    "message": "Bu toplantı Nextcloud Talk üzerinden yapılacaktır"
+  },
+  "ui_description_join_label": {
+    "message": "Toplantı bağlantısı:"
+  },
+  "ui_description_password_line": {
+    "message": "Parola: $1"
+  },
+  "ui_description_help_label": {
+    "message": "Yardım mı gerekiyor?"
+  },
+  "ui_description_help_url": {
+    "message": "https://docs.nextcloud.com/server/latest/user_manual/en/talk/guest.html"
+  },
+  "talk_section_settings": {
+    "message": "Talk ayarları"
+  },
+  "talk_password_toggle_label": {
+    "message": "Parola belirle"
+  },
+  "talk_button_create_room": {
+    "message": "Talk odası oluştur"
+  },
+  "error_credentials_missing": {
+    "message": "Nextcloud oturum bilgileri eksik (eklenti ayarları)."
+  },
+  "error_lobby_set_failed": {
+    "message": "Bekleme salonu ayarlanamadı: $1"
+  },
+  "error_room_delete_failed": {
+    "message": "Oda silinemedi: $1"
+  },
+  "options_title": {
+    "message": "NC Connector for Outlook – Ayarlar"
+  },
+  "connection_setup_title": {
+    "message": "Nextcloud'a bağlan"
+  },
+  "connection_setup_message": {
+    "message": "Lütfen NC Connector'ı Nextcloud hesabınıza bağlayın. Tarayıcınız üzerinden oturum açın ya da kullanıcı adınızı ve uygulama parolanızı girin."
+  },
+  "options_base_url_label": {
+    "message": "Nextcloud adresi"
+  },
+  "enterprise_rollout_seat_required": {
+    "message": "Bu kurulum merkezi olarak yönetiliyor ve size atanmış geçerli bir NC Connector kullanıcı lisansı gerektiriyor."
+  },
+  "enterprise_rollout_backend_required": {
+    "message": "Bu kurulum merkezi olarak yönetiliyor. NC Connector'ı kullanabilmeniz için NC Connector Backend'in Nextcloud'a kurulmuş ve yapılandırılmış olması gerekir. Lütfen yöneticinize başvurun."
+  },
+  "enterprise_rollout_status_unavailable": {
+    "message": "Bu kurulum merkezi olarak yönetiliyor. NC Connector erişimi doğrulanamadı. Lütfen bağlantınızı denetleyip yeniden deneyin."
+  },
+  "options_managed_nextcloud_url_tooltip": {
+    "message": "Nextcloud adresi kuruluşunuz tarafından yönetiliyor."
+  },
+  "options_user_label": {
+    "message": "Kullanıcı adı"
+  },
+  "options_app_pass_label": {
+    "message": "Uygulama parolası"
+  },
+  "options_support_link": {
+    "message": "PayPal: Bağış yap"
+  },
+  "options_save_button": {
+    "message": "Kaydet"
+  },
+  "options_status_save_failed": {
+    "message": "Kaydetme başarısız oldu."
+  },
+  "options_test_button": {
+    "message": "Bağlantıyı sına"
+  },
+  "options_test_running": {
+    "message": "Bağlantı sınanıyor..."
+  },
+  "options_test_missing": {
+    "message": "Lütfen önce adresi, kullanıcı adını ve uygulama parolasını girin."
+  },
+  "options_tab_general": {
+    "message": "Genel"
+  },
+  "options_tab_sharing": {
+    "message": "Paylaşım"
+  },
+  "options_tab_signature": {
+    "message": "İmza"
+  },
+  "options_signature_defaults_heading": {
+    "message": "E-posta imzası"
+  },
+  "options_signature_identity_hint": {
+    "message": "Merkezi imza yalnızca Outlook gönderen hesabı Nextcloud kullanıcısının e-posta adresiyle eşleştiğinde uygulanır."
+  },
+  "options_signature_on_compose_label": {
+    "message": "Yeni iletide imza ekle"
+  },
+  "options_signature_on_reply_label": {
+    "message": "Yanıtlarken imza ekle"
+  },
+  "options_signature_on_forward_label": {
+    "message": "İletirken imza ekle"
+  },
+  "options_signature_backend_inactive_tooltip": {
+    "message": "Merkezi imza politikası etkin değil ya da eksik."
+  },
+  "options_signature_backend_update_required_tooltip": {
+    "message": "Lütfen NC Connector sunucu bileşenini güncelleyin. Bu sürüm merkezi e-posta imzalarını henüz desteklemiyor."
+  },
+  "options_tab_talklink": {
+    "message": "Talk bağlantısı"
+  },
+  "options_tab_advanced": {
+    "message": "Gelişmiş"
+  },
+  "options_tab_debug": {
+    "message": "Hata ayıklama"
+  },
+  "options_tab_about": {
+    "message": "Hakkında"
+  },
+  "options_share_block_lang_label": {
+    "message": "Paylaşım HTML bloğunun dili"
+  },
+  "options_event_description_lang_label": {
+    "message": "Talk açıklama metninin dili"
+  },
+  "options_tls_heading": {
+    "message": "Aktarım güvenliği (TLS)"
+  },
+  "options_tls_use_system_default_label": {
+    "message": "İşletim sisteminin varsayılan TLS politikasını kullan"
+  },
+  "options_tls_enable_12_label": {
+    "message": "TLS 1.2'yi etkinleştir"
+  },
+  "options_tls_enable_13_label": {
+    "message": "TLS 1.3'ü etkinleştir"
+  },
+  "options_tls_hint": {
+    "message": "Devre dışı bırakılırsa NC Connector, eklenti çalışırken seçilen TLS sürümlerini zorunlu kılar."
+  },
+  "options_tls_managed_hint": {
+    "message": "TLS ayarları kuruluşunuz tarafından yönetiliyor ve burada değiştirilemez."
+  },
+  "managed_tls_policy_invalid": {
+    "message": "Merkezi olarak yapılandırılan TLS ayarları geçersiz. Lütfen yöneticinize başvurun. NC Connector bu yapılandırmayla sunucuya bağlanmayacaktır."
+  },
+  "options_tls_apply_failed": {
+    "message": "Seçilen TLS ayarları uygulanamadı: {0}"
+  },
+  "options_tls_selection_required": {
+    "message": "İşletim sisteminin varsayılan TLS politikası devre dışıyken en az bir TLS sürümünü (1.2 veya 1.3) etkinleştirin."
+  },
+  "options_lang_default": {
+    "message": "Varsayılan (arayüz)"
+  },
+  "options_about_license_label": {
+    "message": "Lisans:"
+  },
+  "options_about_license_value": {
+    "message": "AGPL v3"
+  },
+  "options_about_support_note": {
+    "message": "NC Connector for Outlook'un ücretsiz olarak bakımının sürmesi ve geliştirilmesi için."
+  },
+  "options_about_support_heading": {
+    "message": "Destek"
+  },
+  "options_about_homepage_label": {
+    "message": "Ana sayfa:"
+  },
+  "options_about_homepage_link": {
+    "message": "https://nc-connector.de"
+  },
+  "options_about_overview_text": {
+    "message": "Dosya bağlantılarından fazlası\n\nNC Connector; güvenli dosya paylaşımını, Talk toplantılarını, ek otomasyonunu ve merkezi olarak yönetilen e-posta imzalarını doğrudan Thunderbird ve Outlook'ta bir araya getirir. Böylece önemli ekip iş akışları ait oldukları yerde, e-posta ve takvim istemcisinde kalır.\n\nNC Connector neler sunar\n- Parola, son geçerlilik tarihi ve isteğe bağlı ayrı parola gönderimiyle dosya paylaşımı\n- Talk toplantılarını doğrudan takvim randevularından oluşturma ve güncelleme\n- Tek tek elle yapılan adımlar yerine açık kurallarla ek otomasyonu\n- Alışılmış iş akışında tutarlı paylaşım ve davet blokları\n- Nextcloud profil verileriyle yeni ileti, yanıt ve iletme için merkezi e-posta imzaları\n\nNextcloud sunucu bileşeniyle isteğe bağlı\n- Merkezi kullanıcı lisansı ataması ve politika yönetimi\n- Paylaşımlar, Talk davetleri ve e-posta imzaları için özel şablonlar ve tasarımlar\n- Kuruluşlar için ayrı parola gönderimi ve merkezi denetim\n- 1 kullanıcı lisansı = 1 Nextcloud kullanıcısı\n\nSunucu bileşeni olmadan da eklentiler doğrudan kullanılabilir. Sunucu bileşeniyle ekipler ve kuruluşlar için merkezi denetim eklenir."
+  },
+  "options_about_more_info_label": {
+    "message": "Daha fazla bilgi -->"
+  },
+  "options_about_more_info_link": {
+    "message": "Ana sayfayı ziyaret et"
+  },
+  "options_auth_heading": {
+    "message": "Kimlik doğrulama"
+  },
+  "options_auth_manual": {
+    "message": "Elle (kullanıcı adı + uygulama parolası girin)"
+  },
+  "options_auth_login": {
+    "message": "Nextcloud ile giriş (uygulama parolasını otomatik al)"
+  },
+  "options_loginflow_button": {
+    "message": "Nextcloud ile giriş yap..."
+  },
+  "options_loginflow_starting": {
+    "message": "Giriş akışı başlatılıyor..."
+  },
+  "options_loginflow_browser": {
+    "message": "Tarayıcı açıldı. Lütfen girişi Nextcloud'da onaylayın..."
+  },
+  "options_loginflow_success": {
+    "message": "Giriş başarılı. Uygulama parolası alındı."
+  },
+  "options_loginflow_missing": {
+    "message": "Lütfen önce sunucu adresini girin."
+  },
+  "compose_sharing_title": {
+    "message": "Nextcloud paylaşımı ekle"
+  },
+  "options_sharing_base_label": {
+    "message": "Ana klasör"
+  },
+  "options_sharing_base_hint": {
+    "message": "Dosyalar bu klasörün altında saklanır (ör. \"NC Connector\")."
+  },
+  "options_sharing_defaults_heading": {
+    "message": "Varsayılan ayarlar"
+  },
+  "options_sharing_default_share_name_label": {
+    "message": "Paylaşım adı"
+  },
+  "options_sharing_default_permissions_label": {
+    "message": "Varsayılan izinler"
+  },
+  "options_sharing_default_perm_create": {
+    "message": "Yükleme/Oluşturma"
+  },
+  "options_sharing_default_perm_write": {
+    "message": "Düzenleme"
+  },
+  "options_sharing_default_perm_delete": {
+    "message": "Silme"
+  },
+  "options_sharing_default_password_label": {
+    "message": "Parola belirle"
+  },
+  "options_sharing_default_expire_days_label": {
+    "message": "Geçerlilik süresi (gün)"
+  },
+  "options_talk_defaults_heading": {
+    "message": "Varsayılan ayarlar"
+  },
+  "options_talk_delete_room_on_event_delete_label": {
+    "message": "Kayıtlı bir etkinlik silindiğinde Talk odasını da sil"
+  },
+  "options_talk_delete_room_on_event_delete_tooltip": {
+    "message": "NC Connector Talk meta verileri ve bu seçeneğin açılması gerekir. Kaydedilmemiş randevuların temizlenmesi etkin kalır."
+  },
+  "sharing_wizard_title": {
+    "message": "Nextcloud paylaşımı"
+  },
+  "sharing_share_name_label": {
+    "message": "Paylaşım adı"
+  },
+  "sharing_step_security": {
+    "message": "İzinler"
+  },
+  "sharing_permission_read": {
+    "message": "Okuma"
+  },
+  "sharing_permission_create": {
+    "message": "Yükleme"
+  },
+  "sharing_permission_write": {
+    "message": "Düzenleme"
+  },
+  "sharing_permission_delete": {
+    "message": "Silme"
+  },
+  "sharing_password_toggle": {
+    "message": "Parola belirle"
+  },
+  "sharing_password_label": {
+    "message": "Parola"
+  },
+  "sharing_expire_toggle": {
+    "message": "Son geçerlilik tarihi belirle"
+  },
+  "sharing_step_note": {
+    "message": "Not ve bitiş"
+  },
+  "sharing_note_toggle": {
+    "message": "Alıcılar için not ekle"
+  },
+  "sharing_progress_label": {
+    "message": "Paylaşım oluşturuluyor..."
+  },
+  "sharing_button_back": {
+    "message": "Geri"
+  },
+  "sharing_button_next": {
+    "message": "İleri"
+  },
+  "sharing_button_finish": {
+    "message": "Paylaşım oluştur"
+  },
+  "sharing_status_scanning": {
+    "message": "Dosyalar ve klasörler taranıyor..."
+  },
+  "sharing_status_calculating_checksums": {
+    "message": "Sağlama toplamları hesaplanıyor ($1 / $2)..."
+  },
+  "sharing_status_preparing_folders": {
+    "message": "Klasörler hazırlanıyor ($1 / $2)..."
+  },
+  "sharing_status_uploading_summary": {
+    "message": "Dosyalar yükleniyor ($1 / $2) — $3 / $4 — $5"
+  },
+  "sharing_error_share_name": {
+    "message": "Lütfen bir paylaşım adı girin."
+  },
+  "sharing_html_intro": {
+    "message": "Dosyalar Nextcloud üzerinden güvenli ve kişisel verilerin korunmasına uygun şekilde paylaşılmıştır. Paylaşımı görüntülemek için lütfen aşağıdaki Nextcloud bağlantısını açın."
+  },
+  "sharing_html_zip_download_intro": {
+    "message": "Dosyalar Nextcloud üzerinden güvenli ve kişisel verilerin korunmasına uygun şekilde paylaşılmıştır. Paylaşılan dosyaları aşağıdaki bağlantıdan ZIP arşivi olarak indirebilirsiniz."
+  },
+  "sharing_html_password_label": {
+    "message": "Parola"
+  },
+  "sharing_html_expire_label": {
+    "message": "Son geçerlilik tarihi"
+  },
+  "sharing_html_permissions_label": {
+    "message": "İzinleriniz"
+  },
+  "sharing_html_download_label": {
+    "message": "ZIP olarak indir"
+  },
+  "sharing_html_share_link_label": {
+    "message": "Nextcloud bağlantısı"
+  },
+  "sharing_html_footer": {
+    "message": "$1, güvenli e-posta ve dosya alışverişi için bir çözümdür."
+  },
+  "sharing_heading_permissions": {
+    "message": "Paylaşım ayarları"
+  },
+  "sharing_step_expire": {
+    "message": "Son geçerlilik tarihi"
+  },
+  "sharing_expire_hint": {
+    "message": "Bu tarihten sonra bağlantı artık kullanılamaz."
+  },
+  "sharing_step_files_title": {
+    "message": "Paylaşımı hazırla"
+  },
+  "sharing_button_upload": {
+    "message": "Yükle"
+  },
+  "sharing_status_done_row": {
+    "message": "Tamamlandı"
+  },
+  "sharing_status_error_row": {
+    "message": "Hata"
+  },
+  "sharing_status_speed_kbps": {
+    "message": "$1 KB/s"
+  },
+  "sharing_confirm_no_files_message": {
+    "message": "Bu paylaşıma hiç dosya veya klasör eklenmedi. Alıcılar yalnızca kendi dosyalarını yükleyebilir. Devam etmek istiyor musunuz?"
+  },
+  "sharing_status_checking_folder": {
+    "message": "Klasörün kullanılabilirliği denetleniyor..."
+  },
+  "sharing_error_folder_exists": {
+    "message": "Bu adda bir paylaşım klasörü zaten var. Lütfen farklı bir ad seçin."
+  },
+  "sharing_prompt_rename_duplicate": {
+    "message": "\"$1\" dosyası kuyrukta zaten var. Lütfen yeni bir ad girin."
+  },
+  "sharing_html_intro_line": {
+    "message": "Dosyalar Nextcloud üzerinden güvenli ve kişisel verilerin korunmasına uygun şekilde paylaşılmıştır. Paylaşımı görüntülemek için lütfen aşağıdaki Nextcloud bağlantısını açın."
+  },
+  "sharing_html_footer_line": {
+    "message": "Nextcloud, güvenli e-posta ve veri alışverişi için bir çözümdür."
+  },
+  "outlook_tab_ifb": {
+    "message": "IFB"
+  },
+  "outlook_ifb_enabled": {
+    "message": "IFB uç noktasını etkinleştir"
+  },
+  "outlook_ifb_days_label": {
+    "message": "Kapsam (gün):"
+  },
+  "outlook_ifb_port_label": {
+    "message": "Yerel IFB bağlantı noktası:"
+  },
+  "outlook_ifb_cache_hours_label": {
+    "message": "Adres defteri önbelleği (saat):"
+  },
+  "outlook_debug_file_label": {
+    "message": "Hata ayıklama günlük dosyası yaz"
+  },
+  "outlook_debug_anonymize_label": {
+    "message": "Günlükleri anonimleştir"
+  },
+  "outlook_debug_location_prefix": {
+    "message": "Konum: "
+  },
+  "outlook_debug_open_log": {
+    "message": "Günlük dosyasını aç"
+  },
+  "outlook_debug_log_missing": {
+    "message": "Henüz bir günlük dosyası oluşturulmadı."
+  },
+  "outlook_debug_log_open_error": {
+    "message": "Günlük dosyası açılamadı."
+  },
+  "outlook_moderator_hint_no_directory": {
+    "message": "Kullanıcı dizini kullanılamıyor. Lütfen kullanıcı adını elle girin."
+  },
+  "outlook_version_unknown": {
+    "message": "bilinmiyor"
+  },
+  "outlook_loginflow_failed_with_reason": {
+    "message": "Giriş başarısız: $1"
+  },
+  "outlook_status_invalid_server_url": {
+    "message": "Lütfen geçerli bir sunucu adresi girin."
+  },
+  "outlook_test_success_format": {
+    "message": "Bağlantı başarılı$1"
+  },
+  "outlook_test_version_format": {
+    "message": "Nextcloud $1"
+  },
+  "outlook_test_failure_unknown": {
+    "message": "Bilinmeyen hata"
+  },
+  "outlook_test_failure_format": {
+    "message": "Bağlantı başarısız: $1"
+  },
+  "outlook_connection_diagnostics_title": {
+    "message": "Bağlantı tanılama"
+  },
+  "outlook_connection_failure_tls_summary": {
+    "message": "TLS el sıkışması başarısız oldu."
+  },
+  "outlook_connection_failure_tls_guidance": {
+    "message": "NC Connector'da seçilen TLS ayarlarını, sertifika güvenini, proxy/TLS denetimini ve bilgisayarın TLS politikasını denetleyin."
+  },
+  "outlook_connection_failure_certificate_summary": {
+    "message": "Sunucu sertifikası doğrulanamadı."
+  },
+  "outlook_connection_failure_certificate_guidance": {
+    "message": "Sertifika güvenini, ana bilgisayar adının eşleşmesini ve TLS denetimi yapan bir proxy'nin sertifikayı değiştirip değiştirmediğini denetleyin."
+  },
+  "outlook_connection_failure_dns_summary": {
+    "message": "Sunucu adı çözümlenemedi."
+  },
+  "outlook_connection_failure_dns_guidance": {
+    "message": "Sunucu adresini, DNS çözümlemesini, VPN durumunu ve bir proxy'nin farklı bir ana bilgisayar adı bekleyip beklemediğini denetleyin."
+  },
+  "outlook_connection_failure_proxy_summary": {
+    "message": "Güvenli bağlantı kurulamadı."
+  },
+  "outlook_connection_failure_proxy_guidance": {
+    "message": "Proxy ayarlarını, güvenlik duvarı kurallarını, giden bağlantıyı ve TLS denetiminin bağlantıyı engelleyip engellemediğini denetleyin."
+  },
+  "outlook_connection_failure_timeout_summary": {
+    "message": "Bağlantı denemesi zaman aşımına uğradı."
+  },
+  "outlook_connection_failure_timeout_guidance": {
+    "message": "Sunucunun erişilebilirliğini, proxy/güvenlik duvarı gecikmesini ve Nextcloud sunucusunun zamanında yanıt verip vermediğini denetleyin."
+  },
+  "outlook_connection_failure_generic_summary": {
+    "message": "Nextcloud sunucusuyla bağlantı, herhangi bir HTTP yanıtı alınmadan başarısız oldu."
+  },
+  "outlook_connection_failure_generic_guidance": {
+    "message": "Sunucunun erişilebilirliğini, sertifika güvenini, proxy ayarlarını ve bilgisayarın TLS politikasını denetleyin."
+  },
+  "outlook_error_no_appointment": {
+    "message": "Geçerli randevu öğesi belirlenemedi."
+  },
+  "outlook_confirm_replace_room": {
+    "message": "Bu randevu için zaten bir Talk odası var. Değiştirilsin mi?"
+  },
+  "outlook_error_attach_room_to_appointment": {
+    "message": "Talk odası randevuya eklenemedi. Randevunun önceki içeriği korundu."
+  },
+  "outlook_error_create_room_unexpected_format": {
+    "message": "Talk odası oluşturulurken beklenmeyen hata: $1"
+  },
+  "outlook_prompt_open_settings": {
+    "message": "$1\n\nAyarlar şimdi açılsın mı?"
+  },
+  "outlook_error_server_unavailable": {
+    "message": "Nextcloud sunucusuna şu anda erişilemiyor. Lütfen internet bağlantınızı denetleyin."
+  },
+  "outlook_error_connection_failed_format": {
+    "message": "Nextcloud sunucusuyla bağlantı başarısız oldu: $1"
+  },
+  "outlook_error_credentials_not_verified": {
+    "message": "Oturum bilgileri doğrulanamadı."
+  },
+  "outlook_warning_ifb_start_failed_format": {
+    "message": "IFB başlatılamadı: $1"
+  },
+  "outlook_warning_description_update_failed_format": {
+    "message": "Oda açıklaması güncellenemedi: $1"
+  },
+  "outlook_ribbon_group_label": {
+    "message": "NC Connector"
+  },
+  "outlook_ribbon_talk_screentip": {
+    "message": "Nextcloud Talk görüşmesi oluştur"
+  },
+  "outlook_ribbon_talk_supertip": {
+    "message": "Bu randevu için bir Nextcloud Talk görüşmesi oluşturur."
+  },
+  "outlook_ribbon_tab_label": {
+    "message": "NC Connector"
+  },
+  "outlook_ribbon_config_group": {
+    "message": "Yapılandırma"
+  },
+  "outlook_ribbon_settings_label": {
+    "message": "Ayarlar"
+  },
+  "outlook_ribbon_settings_screentip": {
+    "message": "NC Connector ayarları"
+  },
+  "outlook_ribbon_settings_supertip": {
+    "message": "Sunucuyu ve oturum bilgilerini yönetin."
+  },
+  "outlook_ribbon_sharing_screentip": {
+    "message": "Nextcloud paylaşım bağlantısı ekle"
+  },
+  "outlook_ribbon_sharing_supertip": {
+    "message": "Seçilen dosyalar için bir Nextcloud paylaşım bağlantısı oluşturur ve iletiye ekler."
+  },
+  "outlook_error_no_mail_item": {
+    "message": "Etkin bir e-posta öğesi bulunamadı."
+  },
+  "outlook_error_insert_html_failed_format": {
+    "message": "HTML iletiye eklenemedi: $1"
+  },
+  "outlook_about_version_format": {
+    "message": "Sürüm: $1"
+  },
+  "outlook_about_copyright": {
+    "message": "Telif hakkı 2025 Bastian Kleinschmidt"
+  },
+  "outlook_license_file_missing_format": {
+    "message": "Lisans dosyası bulunamadı:\r\n$1"
+  },
+  "outlook_license_file_open_error_format": {
+    "message": "Lisans dosyası açılamadı: $1"
+  },
+  "outlook_sharing_fallback_share_name": {
+    "message": "Paylaşım"
+  },
+  "outlook_sharing_expire_must_be_future": {
+    "message": "Son geçerlilik tarihi ileri bir tarih olmalıdır."
+  },
+  "outlook_sharing_select_file_or_folder": {
+    "message": "Lütfen en az bir dosya veya klasör seçin."
+  },
+  "outlook_sharing_upload_first": {
+    "message": "Lütfen önce seçilen dosyaları yükleyin."
+  },
+  "outlook_sharing_create_failed_format": {
+    "message": "Paylaşım oluşturulamadı: $1"
+  },
+  "outlook_sharing_folder_check_failed_format": {
+    "message": "Paylaşım klasörü denetlenemedi: $1"
+  },
+  "outlook_sharing_status_cancelled": {
+    "message": "İptal edildi"
+  },
+  "outlook_sharing_upload_cancelled": {
+    "message": "Yükleme iptal edildi."
+  },
+  "outlook_sharing_upload_failed": {
+    "message": "Yükleme başarısız oldu."
+  },
+  "outlook_sharing_upload_failed_format": {
+    "message": "Yükleme başarısız oldu: $1"
+  },
+  "outlook_nextcloud_minimum_version_required": {
+    "message": "NC Connector için Nextcloud 32 veya daha yeni bir sürüm gerekir. Algılanan sürüm: $1"
+  },
+  "outlook_sharing_source_changed": {
+    "message": "Seçilen bir dosya tarandıktan sonra değişti. Yüklemeyi yeniden başlatın."
+  },
+  "outlook_sharing_linked_item_unsupported": {
+    "message": "Seçim bir sembolik bağlantı ya da bağlantı noktası (junction) içeriyor. Bağlantılı öğeyi kaldırıp yüklemeyi yeniden başlatın."
+  },
+  "outlook_sharing_insufficient_storage": {
+    "message": "Nextcloud'da bu yükleme için yeterli boş alan yok."
+  },
+  "outlook_sharing_rename_folder_title": {
+    "message": "Klasörü yeniden adlandır"
+  },
+  "outlook_sharing_rename_file_title": {
+    "message": "Dosyayı yeniden adlandır"
+  },
+  "outlook_sharing_rename_folder_prompt": {
+    "message": "Lütfen yeni bir klasör adı girin:"
+  },
+  "options_sharing_attachments_always_label": {
+    "message": "Ekleri her zaman NC Connector ile işle"
+  },
+  "options_sharing_attachments_always_tooltip_line1": {
+    "message": "Yeni ekler yazılan iletiden kaldırılır ve NC Connector ile işlenir."
+  },
+  "options_sharing_attachments_always_tooltip_line2": {
+    "message": "Paylaşım sihirbazı doğrudan dosya adımında açılır."
+  },
+  "options_sharing_attachments_always_tooltip_line3": {
+    "message": "Son ileti, dosya ekleri yerine paylaşım bağlantıları içerir."
+  },
+  "options_sharing_attachments_always_tooltip_title": {
+    "message": "📎 Her zaman NC Connector ile"
+  },
+  "options_sharing_attachments_heading": {
+    "message": "Ekler"
+  },
+  "options_sharing_attachment_link_target_label": {
+    "message": "Ek bağlantısının hedefi"
+  },
+  "options_sharing_attachment_link_target_share_page": {
+    "message": "Nextcloud paylaşım sayfası"
+  },
+  "options_sharing_attachment_link_target_zip_download": {
+    "message": "ZIP olarak indirme"
+  },
+  "options_sharing_attachment_link_target_tooltip_title": {
+    "message": "🔗 Ek bağlantısının hedefi"
+  },
+  "options_sharing_attachment_link_target_tooltip_line1": {
+    "message": "ZIP olarak indirme, paylaşılan dosyaları doğrudan ZIP arşivi olarak indirir."
+  },
+  "options_sharing_attachment_link_target_tooltip_line2": {
+    "message": "Nextcloud paylaşım sayfası, paylaşımı önce tarayıcıda açar."
+  },
+  "options_sharing_attachment_link_target_tooltip_line3": {
+    "message": "Bu seçim yalnızca ek modunda geçerlidir, elle oluşturulan paylaşımlar değişmez."
+  },
+  "sharing_attachment_link_target_invalid_url": {
+    "message": "Nextcloud paylaşım adresinden ZIP indirme bağlantısı oluşturulamadı."
+  },
+  "options_sharing_attachments_lock_step1": {
+    "message": "Thunderbird Ayarlar > Oluşturma > Ekler bölümünü açın."
+  },
+  "options_sharing_attachments_lock_step2": {
+    "message": "\"Şu boyuttan büyük dosyaları yükle\" seçeneğini devre dışı bırakın."
+  },
+  "options_sharing_attachments_lock_step3": {
+    "message": "Bu eklenti ayarlarını yeniden açın."
+  },
+  "options_sharing_attachments_lock_text": {
+    "message": "Thunderbird'ün \"Şu boyuttan büyük dosyaları yükle\" seçeneği etkin ($1 MB). Bu, NC Connector ek otomasyonuyla çakışıyor. Aşağıdaki ek seçenekleri kilitlendi."
+  },
+  "options_sharing_attachments_offer_label": {
+    "message": "Şu boyuttan büyük dosyalar için yükleme öner"
+  },
+  "options_sharing_attachments_offer_suffix": {
+    "message": "MB"
+  },
+  "options_sharing_attachments_offer_tooltip_line1": {
+    "message": "Tüm eklerin toplam boyutu değerlendirilir."
+  },
+  "options_sharing_attachments_offer_tooltip_line2": {
+    "message": "Sınır aşılırsa NC Connector ile paylaşabilir ya da en son seçilen ek grubunu kaldırabilirsiniz."
+  },
+  "options_sharing_attachments_offer_tooltip_line3": {
+    "message": "Kaldırma işlemi iletiyi yeniden sınırın altına indirir."
+  },
+  "options_sharing_attachments_offer_tooltip_title": {
+    "message": "📏 Ek boyutu sınırı"
+  },
+  "options_sharing_default_password_separate_label": {
+    "message": "Parolayı ayrı gönder"
+  },
+  "options_sharing_permissions_tooltip_line1": {
+    "message": "Bu değerler yeni paylaşımlar için varsayılan olarak kullanılır."
+  },
+  "options_sharing_permissions_tooltip_line2": {
+    "message": "Paylaşım sihirbazında yine de değiştirilebilir."
+  },
+  "options_sharing_permissions_tooltip_line3": {
+    "message": "Ek modunda alıcı izni her zaman yalnızca okumadır."
+  },
+  "options_sharing_permissions_tooltip_title": {
+    "message": "🛡️ Varsayılan izinler"
+  },
+  "sharing_attachment_automation_locked_error": {
+    "message": "Thunderbird'ün \"Şu boyuttan büyük dosyaları yükle\" seçeneği etkin ($1 MB). Bu, NC Connector ek otomasyonuyla çakışıyor. Aşağıdaki ek seçenekleri kilitlendi."
+  },
+  "outlook_attachment_policy_pending": {
+    "message": "Ek kuralları güncelleniyor. Lütfen birazdan yeniden göndermeyi deneyin."
+  },
+  "outlook_attachment_routing_required": {
+    "message": "Bu iletinin ekleri NC Connector üzerinden paylaşılmalıdır. Dosyaları paylaşın ya da ilgili ekleri kaldırın. İleti gönderilmedi."
+  },
+  "sharing_attachment_mode_reason_always": {
+    "message": "Ek modu etkin. Seçilen ekler NC Connector ile paylaşılacak."
+  },
+  "sharing_attachment_mode_reason_threshold": {
+    "message": "Ek boyutu sınırı aşıldı: $1 > $2. Son eklenen: \"$3\" ($4). Bu ekler NC Connector ile paylaşılacak."
+  },
+  "sharing_attachment_prompt_last_unknown": {
+    "message": "Bilinmeyen ek"
+  },
+  "sharing_attachment_prompt_reason": {
+    "message": "Eklerin toplam boyutu $1 ve ayarlanan $2 sınırını aşıyor. Son eklenen: \"$3\" ($4)."
+  },
+  "sharing_attachment_prompt_remove_last": {
+    "message": "En son seçilen ekleri kaldır"
+  },
+  "sharing_attachment_prompt_share": {
+    "message": "NC Connector ile paylaş"
+  },
+  "sharing_attachment_prompt_title": {
+    "message": "Ek boyutu sınırı aşıldı"
+  },
+  "sharing_html_password_mail_intro": {
+    "message": "Paylaşılan bağlantının parolası aşağıdadır."
+  },
+  "sharing_html_secret_mail_intro": {
+    "message": "Paylaşılan bağlantının parolasını görüntülemek için lütfen bu tek kullanımlık gizli bağlantıyı açın."
+  },
+  "sharing_html_secret_link_label": {
+    "message": "Gizli bağlantı"
+  },
+  "sharing_html_password_separate_hint": {
+    "message": "Parola ayrı bir e-postayla gönderilecektir."
+  },
+  "sharing_password_mail_notify_success": {
+    "message": "Parola e-postası $1 alıcıya gönderildi."
+  },
+  "sharing_password_secrets_fallback_warning": {
+    "message": "Nextcloud Secrets kullanılamıyor. Parola bunun yerine ayrı bir düz metin e-postayla iletilecek."
+  },
+  "sharing_password_mail_notify_title": {
+    "message": "NC Connector"
+  },
+  "sharing_password_mail_subject": {
+    "message": "Paylaşılan bağlantının parolası"
+  },
+  "sharing_password_mail_subject_with_label": {
+    "message": "Paylaşılan bağlantının parolası: $1"
+  },
+  "sharing_password_separate_toggle": {
+    "message": "Parolayı ayrı e-postayla gönder"
+  },
+  "talk_option_moderator_title": {
+    "message": "👑 Moderatörlük devri"
+  },
+  "talk_option_moderator_line1": {
+    "message": "Seçilen kullanıcı oda oluşturulduktan sonra yetkilendirilir."
+  },
+  "talk_option_moderator_line2": {
+    "message": "Devir başarılı olursa odayı oluşturan kişi odadan ayrılır."
+  },
+  "talk_option_moderator_line3": {
+    "message": "Devir başarısız olursa oda sahipliği oluşturan kişide kalır."
+  },
+  "talk_system_addressbook_required_short": {
+    "message": "Etkin bir Nextcloud sistem adres defteri gerekir."
+  },
+  "talk_system_addressbook_required_message": {
+    "message": "Bu özellik için etkin bir Nextcloud sistem adres defteri gerekir."
+  },
+  "talk_system_addressbook_invalid_response": {
+    "message": "Nextcloud geçersiz bir sistem adres defteri döndürdü. Lütfen yeniden deneyin ya da yöneticinize başvurun."
+  },
+  "talk_system_addressbook_fetch_failed": {
+    "message": "Nextcloud sistem adres defteri yüklenemedi. Bağlantınızı ve oturum bilgilerinizi denetleyip yeniden deneyin."
+  },
+  "talk_system_addressbook_admin_link_label": {
+    "message": "Kurulum kılavuzu"
+  },
+  "policy_warning_no_seat": {
+    "message": "Hesabınıza atanmış bir NC Connector kullanıcı lisansı yok. Paylaşım ve Talk özelliklerini yerel ayarlarınızla kullanmaya devam edebilirsiniz. Pro özellikler için yöneticinizin size bir kullanıcı lisansı ataması gerekir."
+  },
+  "policy_admin_controlled_tooltip": {
+    "message": "Yönetici tarafından denetleniyor"
+  },
+  "policy_warning_admin_link_label": {
+    "message": "Lisansı sunucu bileşeninde yönet"
+  },
+  "policy_warning_title": {
+    "message": "NC Connector durumu"
+  },
+  "policy_warning_license_invalid": {
+    "message": "Sunucu bileşeni bu özelliği kullanma izninizi doğrulayamadı."
+  },
+  "policy_license_grace_format": {
+    "message": "Lisansınızın süresi doldu. Etkin bir kullanıcı lisansı atanmış kullanıcılar Pro özellikleri $1 tarihine kadar kullanmaya devam edebilir."
+  },
+  "policy_license_grace": {
+    "message": "Lisansınızın süresi doldu. Etkin bir kullanıcı lisansı atanmış kullanıcılar Pro özellikleri ek süre boyunca kullanmaya devam edebilir."
+  },
+  "email_signature_policy_unavailable": {
+    "message": "Merkezi gönderim politikaları denetlenemedi. Kuruluşunuz gönderime yalnızca başarılı bir denetimden sonra izin veriyor. Nextcloud bağlantısını ve NC Connector Backend'in erişilebilirliğini denetleyin. İleti gönderilmedi, taslak olarak kaydedebilirsiniz."
+  },
+  "email_signature_send_reconcile_failed": {
+    "message": "Zorunlu merkezi imza doğru şekilde eklenemedi ya da güncellenemedi. İleti gönderilmedi. Lütfen yeniden deneyin. Sorun sürerse destek ekibine başvurun."
+  },
+  "policy_license_expired": {
+    "message": "Lisansınızın süresi doldu ve ek süre sona erdi. Pro özellikler artık kullanılamıyor. Temel özellikleri kullanmaya devam edebilirsiniz."
+  },
+  "policy_license_inactive": {
+    "message": "Lisansınız şu anda etkin değil. Pro özellikler kullanılamıyor."
+  },
+  "policy_license_invalid": {
+    "message": "Lisansınız geçersiz. Pro özellikler kullanılamıyor."
+  },
+  "policy_license_activation_conflict": {
+    "message": "Bu lisans başka bir Nextcloud kurulumu için zaten etkinleştirilmiş."
+  },
+  "policy_license_activation_required": {
+    "message": "Bu Nextcloud kurulumu için lisans etkinleştirmesi doğrulanamadı."
+  },
+  "policy_license_offline_expired": {
+    "message": "Lisans zamanında doğrulanamadı. Doğrulama başarılı olana kadar Pro özellikler kullanılamaz."
+  },
+  "policy_license_connection_error": {
+    "message": "Lisans eşitlemesi başarısız oldu. Bu, lisansın geçersiz olduğu anlamına gelmez."
+  },
+  "policy_license_last_sync_format": {
+    "message": "Son başarılı eşitleme: $1."
+  },
+  "policy_license_offline_until_format": {
+    "message": "Çevrimdışı doğrulama için son tarih: $1."
+  },
+  "policy_license_admin_hint": {
+    "message": "Lisansı Nextcloud sunucu bileşeninizde denetleyin."
+  },
+  "policy_license_user_hint": {
+    "message": "Lütfen Nextcloud yöneticinize başvurun."
+  },
+  "policy_warning_seat_suspended": {
+    "message": "NC Connector kullanıcı lisansınız askıya alındı. Pro özellikler kullanılamıyor."
+  },
+  "policy_warning_seat_unavailable": {
+    "message": "Size atanan NC Connector kullanıcı lisansı şu anda kullanılamıyor."
+  },
+  "policy_warning_backend_unavailable": {
+    "message": "Nextcloud sunucu bileşeninin durumu alınamadı. Lütfen bağlantıyı denetleyip yeniden deneyin."
+  },
+  "options_lang_custom": {
+    "message": "Özel (sunucu bileşeni şablonu)"
+  },
+  "sharing_password_separate_backend_required_tooltip": {
+    "message": "Bu özellik için Nextcloud sunucu bileşeni gerekir."
+  },
+  "sharing_password_separate_no_seat_tooltip": {
+    "message": "Bu özellik için yöneticinizin hesabınıza bir NC Connector kullanıcı lisansı ataması gerekir."
+  },
+  "sharing_password_delivery_mode_label": {
+    "message": "Parola iletimi"
+  },
+  "sharing_password_delivery_plain": {
+    "message": "Düz metin"
+  },
+  "sharing_password_delivery_secrets": {
+    "message": "Nextcloud gizli bağlantısı"
+  },
+  "sharing_password_delivery_enable_separate_tooltip": {
+    "message": "Önce ayrı parola gönderimini etkinleştirin."
+  },
+  "sharing_password_delivery_unavailable_tooltip": {
+    "message": "Nextcloud Secrets kullanılamıyor. Düz metin kullanılacak."
+  },
+  "options_update_heading": {
+    "message": "Güncellemeler"
+  },
+  "options_update_notify_label": {
+    "message": "Yeni sürümlerden beni haberdar et"
+  },
+  "options_update_installed_format": {
+    "message": "Yüklü sürüm: $1"
+  },
+  "options_update_latest_format": {
+    "message": "En son sürüm: $1"
+  },
+  "options_update_last_checked_format": {
+    "message": "Son denetim: $1"
+  },
+  "options_update_not_checked": {
+    "message": "henüz denetlenmedi"
+  },
+  "options_update_check_now": {
+    "message": "Şimdi denetle"
+  },
+  "options_update_download": {
+    "message": "GitHub'dan indir"
+  },
+  "options_update_no_download": {
+    "message": "İndirilebilir dosya yok"
+  },
+  "options_update_changelog_heading": {
+    "message": "Yenilikler"
+  },
+  "options_update_changelog_empty": {
+    "message": "Henüz bir değişiklik özeti yok."
+  },
+  "options_update_check_running": {
+    "message": "Güncellemeler denetleniyor..."
+  },
+  "options_update_check_failed_format": {
+    "message": "Güncelleme denetimi başarısız oldu: $1"
+  },
+  "options_update_no_update": {
+    "message": "En son sürümü kullanıyorsunuz."
+  },
+  "options_update_available_status_format": {
+    "message": "$1 sürümü kullanılabilir."
+  },
+  "options_update_available_title": {
+    "message": "NC Connector güncellemesi var"
+  },
+  "options_update_available_message_format": {
+    "message": "NC Connector $1 kullanılabilir.\n\n$2\n\nGitHub indirme sayfası şimdi açılsın mı?"
+  },
+  "options_update_changelog_added": {
+    "message": "Eklenenler"
+  },
+  "options_update_changelog_changed": {
+    "message": "Değişenler"
+  },
+  "options_update_changelog_fixed": {
+    "message": "Düzeltilenler"
+  },
+  "sharing_base_path_info": {
+    "message": "Hedef klasör:"
+  },
+  "sharing_button_add_local": {
+    "message": "+ Yerel"
+  },
+  "sharing_button_add_nextcloud": {
+    "message": "+ Nextcloud dosyalarım"
+  },
+  "sharing_button_add_nextcloud_files": {
+    "message": "Dosya seç"
+  },
+  "sharing_button_add_nextcloud_folder": {
+    "message": "Klasör seç"
+  },
+  "sharing_source_local": {
+    "message": "Yerel"
+  },
+  "sharing_source_nextcloud": {
+    "message": "Nextcloud dosyalarım"
+  },
+  "sharing_queue_entries_summary": {
+    "message": "Öğe: $1"
+  },
+  "sharing_queue_sources_summary": {
+    "message": "Kaynak: $1"
+  },
+  "sharing_queue_total_summary": {
+    "message": "Toplam: $1"
+  },
+  "sharing_queue_storage_loading": {
+    "message": "Depolama bilgisi yükleniyor..."
+  },
+  "sharing_queue_storage_available": {
+    "message": "Boş alan: $1 / $2"
+  },
+  "sharing_queue_storage_unlimited": {
+    "message": "Depolama sınırı yok · $1 kullanılıyor"
+  },
+  "sharing_queue_storage_unknown": {
+    "message": "Depolama bilgisi alınamıyor"
+  },
+  "sharing_queue_storage_insufficient": {
+    "message": "Gereken: $1 · Kullanılabilir: $2"
+  },
+  "sharing_queue_expand_folder": {
+    "message": "$1 klasörünü genişlet"
+  },
+  "sharing_queue_collapse_folder": {
+    "message": "$1 klasörünü daralt"
+  },
+  "sharing_queue_remove_item": {
+    "message": "Kaldır: $1"
+  },
+  "sharing_status_waiting": {
+    "message": "Bekliyor"
+  },
+  "sharing_files_empty": {
+    "message": "Dosya seçilmedi."
+  },
+  "outlook_sharing_queue_read_failed": {
+    "message": "Seçilen öğe okunamadı: $1"
+  },
+  "outlook_nextcloud_picker_load_failed": {
+    "message": "Nextcloud klasörü yüklenemedi."
+  },
+  "outlook_sharing_source_my_nextcloud": {
+    "message": "Nextcloud dosyalarım"
+  },
+  "outlook_nextcloud_picker_files_title": {
+    "message": "Dosya seç"
+  },
+  "outlook_nextcloud_picker_folder_title": {
+    "message": "Klasör seç"
+  },
+  "outlook_nextcloud_picker_filter_placeholder": {
+    "message": "Ada göre filtrele..."
+  },
+  "outlook_nextcloud_picker_navigate_back": {
+    "message": "Geri"
+  },
+  "outlook_nextcloud_picker_navigate_forward": {
+    "message": "İleri"
+  },
+  "outlook_nextcloud_picker_navigate_up": {
+    "message": "Bir üst düzey"
+  },
+  "outlook_nextcloud_picker_refresh": {
+    "message": "Yenile"
+  },
+  "outlook_nextcloud_picker_column_name": {
+    "message": "Ad"
+  },
+  "outlook_nextcloud_picker_column_size": {
+    "message": "Boyut"
+  },
+  "outlook_nextcloud_picker_column_modified": {
+    "message": "Değiştirilme"
+  },
+  "outlook_nextcloud_picker_no_selection": {
+    "message": "Dosya seçilmedi"
+  },
+  "outlook_nextcloud_picker_no_preview": {
+    "message": "Önizleme yok"
+  },
+  "outlook_nextcloud_picker_multiple_selection": {
+    "message": "Seçilen öğe: {0}"
+  },
+  "outlook_nextcloud_picker_preview_loading": {
+    "message": "Önizleme yükleniyor..."
+  },
+  "outlook_nextcloud_picker_preview_load_failed": {
+    "message": "Önizleme yüklenemedi"
+  },
+  "outlook_nextcloud_picker_preview_skipped": {
+    "message": "Büyük dosyalar için önizleme atlandı"
+  },
+  "outlook_nextcloud_picker_close_button": {
+    "message": "Kapat"
+  },
+  "outlook_nextcloud_picker_select_files_button": {
+    "message": "Dosyaları seç"
+  },
+  "outlook_nextcloud_picker_select_folder_button": {
+    "message": "Geçerli klasörü seç"
+  },
+  "outlook_nextcloud_picker_loading": {
+    "message": "Klasör yükleniyor..."
+  },
+  "outlook_nextcloud_picker_reading_folder": {
+    "message": "Klasör içeriği okunuyor..."
+  },
+  "outlook_nextcloud_picker_storage_used": {
+    "message": "Depolama: $1 kullanılıyor"
+  },
+  "outlook_nextcloud_picker_storage_of": {
+    "message": "Depolama: $1 / $2 kullanılıyor"
+  }
+}

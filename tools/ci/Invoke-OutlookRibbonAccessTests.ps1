@@ -167,7 +167,7 @@ internal static class RibbonAccessTests
         Set(offline, "LicenseConnectionError", true);
         Set(offline, "LicenseLastSyncAtIso", "2026-10-01T10:00:00Z");
         Set(offline, "LicenseOfflineUntilIso", "2026-10-15T10:00:00Z");
-        foreach (string locale in new[] { "de", "en", "fr", "cs", "es", "hu", "it", "ja", "nl", "pl", "pt_BR", "pt_PT", "ru", "zh_CN", "zh_TW" })
+        foreach (string locale in new[] { "de", "en", "fr", "cs", "es", "hu", "it", "ja", "nl", "pl", "pt_BR", "pt_PT", "ru", "tr", "zh_CN", "zh_TW" })
         {
             Call(T("Utilities.Strings"), "SetPreferredUiLanguage", locale);
             foreach (string notice in new[] { Text("EnterpriseRolloutSeatRequired"), Text("EnterpriseRolloutBackendRequired"), Text("EnterpriseRolloutStatusUnavailable"), ActionNotice(Settings(true, true), offline, false) })
