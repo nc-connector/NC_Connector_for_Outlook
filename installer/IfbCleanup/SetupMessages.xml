@@ -13,6 +13,7 @@
   <language id="pt_BR"><outlook>Feche o Outlook em todas as sessões do Windows e execute a instalação novamente.</outlook><rollback>A reversão de alterações do Windows Installer deve estar habilitada. Entre em contato com o administrador.</rollback></language>
   <language id="pt_PT"><outlook>Feche o Outlook em todas as sessões do Windows e execute novamente a instalação.</outlook><rollback>A reversão de alterações do Windows Installer tem de estar ativada. Contacte o administrador.</rollback></language>
   <language id="ru"><outlook>Закройте Outlook во всех сеансах Windows, затем снова запустите установку.</outlook><rollback>Откат изменений установщика Windows должен быть включён. Обратитесь к администратору.</rollback></language>
+  <language id="tr"><outlook>Lütfen tüm Windows oturumlarında Outlook'u kapatın, ardından kurulumu yeniden çalıştırın.</outlook><rollback>Windows Installer geri alma özelliği etkin olmalıdır. Lütfen yöneticinize başvurun.</rollback></language>
   <language id="zh_CN"><outlook>请关闭所有 Windows 会话中的 Outlook，然后重新运行安装程序。</outlook><rollback>必须启用 Windows Installer 回滚功能。请联系管理员。</rollback></language>
   <language id="zh_TW"><outlook>請關閉所有 Windows 工作階段中的 Outlook，然後重新執行安裝程式。</outlook><rollback>必須啟用 Windows Installer 復原功能。請聯絡管理員。</rollback></language>
 </messages>

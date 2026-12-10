@@ -58,7 +58,7 @@ internal static class IfbInstallerTests
         Check(IfbCleanupProgram.IsUserSid("S-1-12-1-1-2-3-4"), "Entra user SID supported");
         Check(!IfbCleanupProgram.IsUserSid(Sid + "_Classes") && !IfbCleanupProgram.IsUserSid("S-1-5-18"),
             "Exclude classes and system hives");
-        foreach (string culture in new[] { "de", "en", "fr", "cs", "es", "hu", "it", "ja", "nl", "pl", "pt-BR", "pt-PT", "ru", "zh-CN", "zh-TW" })
+        foreach (string culture in new[] { "de", "en", "fr", "cs", "es", "hu", "it", "ja", "nl", "pl", "pt-BR", "pt-PT", "ru", "tr", "zh-CN", "zh-TW" })
         {
             foreach (string key in new[] { "outlook", "rollback" })
             {
